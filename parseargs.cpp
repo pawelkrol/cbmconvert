@@ -29,6 +29,9 @@ const std::map<file_format, std::set<file_format>> valid_conversions{
   { file_format_aas, { file_format_fcp, file_format_kla, file_format_png } },
   { file_format_art, { file_format_png } },
   { file_format_fcp, { file_format_aas, file_format_kla, file_format_png } },
+  { file_format_fd2, { file_format_png } },
+  { file_format_fun, { file_format_png } },
+  { file_format_gun, { file_format_png } },
   { file_format_kla, { file_format_aas, file_format_fcp, file_format_png } },
   { file_format_png, { file_format_aas, file_format_art, file_format_fcp, file_format_kla } },
 };
@@ -37,6 +40,9 @@ const std::map<file_format, source_config> source_configs{
   { file_format_aas, { false, false } },
   { file_format_art, { false, false } },
   { file_format_fcp, { false, false } },
+  { file_format_fd2, { false, false } },
+  { file_format_fun, { false, false } },
+  { file_format_gun, { false, false } },
   { file_format_kla, { false, false } },
   { file_format_png, { true, true  } },
 };
@@ -45,6 +51,9 @@ const std::map<std::string, file_format> file_formats{
   { ".aas", file_format_aas },
   { ".art", file_format_art },
   { ".fcp", file_format_fcp },
+  { ".fd2", file_format_fd2 },
+  { ".fun", file_format_fun },
+  { ".gun", file_format_gun },
   { ".kla", file_format_kla },
   { ".png", file_format_png },
 };
@@ -53,8 +62,8 @@ const std::map<std::string, file_format> file_formats{
 
 std::optional<program_arguments> parse_args(int argc, const char **argv) {
   po::options_description desc
-    ("\ncbmconvert 1.0.0 - versatile CBM graphics file converter"
-     "\nCopyright (C) 2025-09-06 by Pawel Krol\n"
+    ("\ncbmconvert 1.1.0 - versatile CBM graphics file converter"
+     "\nCopyright (C) 2025-09-23 by Pawel Krol\n"
      "\nUsage: cbmconvert [--background=<0..15>] [--force] [--interpolate] [--palette=<colodore|pepto|vice>] <input-file> <output-file>"
      "\nArguments");
 

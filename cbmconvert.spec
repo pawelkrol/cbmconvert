@@ -1,5 +1,5 @@
 Name:           cbmconvert
-Version:        1.0.0
+Version:        1.1.0
 Release:        1
 Summary:        A versatile CBM graphics file converter
 
@@ -13,9 +13,10 @@ Requires:       boost-devel libcbmgfx libpng
 %description
 A versatile suite of tools providing conversion utilities for
 various Commodore 64 graphic formats: Advanced Art Studio, Art
-Studio, FacePainter, KoalaPainter, and PNG files. Conversions
-between Commodore 64 & PNG graphic formats are performed using
-one of the available colour palettes: Colodore, Pepto, VICE.
+Studio, FacePainter, FLI Designer, Fun Painter, Gunpaint,
+KoalaPainter, and PNG files. Conversions between Commodore 64
+and PNG graphic formats are performed using one of the
+available colour palettes: Colodore, Pepto, VICE.
 
 %global debug_package %{nil}
 %prep
@@ -34,6 +35,10 @@ find %{buildroot} -name '*.la' -exec rm -f {} ';'
 %{_bindir}/%{name}
 
 %changelog
-* Sat Sep 06 2025 Pawel Krol <djgruby@gmail.com>
+* Tue Sep 23 2025 Pawel Krol <djgruby@gmail.com> - 1.1.0-1
+- Add conversion methods for FLI Designer, Fun Painter, and
+Gunpaint file formats into PNG files.
+
+* Sat Sep 06 2025 Pawel Krol <djgruby@gmail.com> - 1.0.0-1
 - Initial release providing conversion utilities for various
 hires and multicolour file formats as well as PNG files.

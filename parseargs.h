@@ -10,8 +10,11 @@ enum file_format {
   file_format_aas = 0,
   file_format_art = 1,
   file_format_fcp = 2,
-  file_format_kla = 3,
-  file_format_png = 4,
+  file_format_fd2 = 3,
+  file_format_fun = 4,
+  file_format_gun = 5,
+  file_format_kla = 6,
+  file_format_png = 7,
 };
 
 struct source_config {

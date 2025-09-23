@@ -6,7 +6,8 @@ conversion utilities for various [Commodore 64] graphic
 formats.
 
 It accepts [Advanced Art Studio], [Art Studio],
-[FacePainter], [KoalaPainter], [PNG] files on the input.
+[FacePainter], [FLI Designer], [Fun Painter], [Gunpaint],
+[KoalaPainter], [PNG] files on the input.
 
 It can produce [Advanced Art Studio], [Art Studio],
 [FacePainter], [KoalaPainter], [PNG] files on the output.
@@ -24,6 +25,9 @@ List of available lossless conversion methods:
 * `fcp2aas` - `FacePainter` to `Advanced Art Studio` multicolour graphic converter.
 * `fcp2kla` - `FacePainter` to `KoalaPainter` multicolour graphic converter.
 * `fcp2png` - `FacePainter` to `PNG` multicolour graphic converter.
+* `fli2png` - `FLI Designer` to `PNG` FLI graphic converter.
+* `fun2png` - `Fun Painter` to `PNG` Interlaced FLI graphic converter.
+* `gun2png` - `Gunpaint` to `PNG` Interlaced FLI graphic converter.
 * `kla2aas` - `KoalaPainter` to `Advanced Art Studio` multicolour graphic converter.
 * `kla2fcp` - `KoalaPainter` to `FacePainter` multicolour graphic converter.
 * `kla2png` - `KoalaPainter` to `PNG` multicolour graphic converter.
@@ -34,7 +38,7 @@ List of available lossless conversion methods:
 
 ## Version
 
-Version 1.0.0 (2025-09-06)
+Version 1.1.0 (2025-09-23)
 
 ## Prerequisites
 
@@ -44,8 +48,8 @@ Install build, test and runtime libraries:
 
 Install the latest version of [libcbmgfx] graphics library:
 
-    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.0.0/libcbmgfx-1.0.0-1.x86_64.rpm
-    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.0.0/libcbmgfx-devel-1.0.0-1.x86_64.rpm
+    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.1.0/libcbmgfx-1.1.0-1.x86_64.rpm
+    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.1.0/libcbmgfx-devel-1.1.0-1.x86_64.rpm
 
 Install packaging software (optional, if you want to build
 an RPM package):
@@ -99,6 +103,9 @@ license. See [LICENSE] for more information.
 [Colodore]: https://www.pepto.de/projects/colorvic
 [Commodore 64]: https://en.wikipedia.org/wiki/Commodore_64
 [FacePainter]: https://csdb.dk/release/?id=30873
+[FLI Designer]: https://csdb.dk/release/?id=31592
+[Fun Painter]: https://csdb.dk/release/?id=143804
+[Gunpaint]: https://csdb.dk/release/?id=98240
 [KoalaPainter]: https://csdb.dk/release/?id=67839
 [LICENSE]: https://github.com/pawelkrol/cbmconvert/blob/master/LICENSE.md
 [libcbmgfx]: https://github.com/pawelkrol/libcbmgfx

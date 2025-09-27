@@ -14,7 +14,7 @@ OBJS        := $(SRCS:.cpp=.o)
 MAIN_CPP    := main.cpp
 
 CBMCONVERT  := cbmconvert
-VERSION     := 1.1.0
+VERSION     := 1.2.0
 
 TEST        := test
 TEST_CPP    := $(TEST).cpp

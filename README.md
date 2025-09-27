@@ -14,7 +14,7 @@ It can produce [Advanced Art Studio], [Art Studio],
 
 Conversions between [Commodore 64] and [PNG] graphic
 formats are performed using one of the available colour
-palettes: [Colodore], [Pepto], [VICE].
+palettes: [Colodore], PALette 6569R5, [Pepto], [VICE].
 
 List of available lossless conversion methods:
 
@@ -38,7 +38,7 @@ List of available lossless conversion methods:
 
 ## Version
 
-Version 1.1.0 (2025-09-23)
+Version 1.2.0 (2025-09-27)
 
 ## Prerequisites
 
@@ -48,8 +48,8 @@ Install build, test and runtime libraries:
 
 Install the latest version of [libcbmgfx] graphics library:
 
-    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.1.0/libcbmgfx-1.1.0-1.x86_64.rpm
-    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.1.0/libcbmgfx-devel-1.1.0-1.x86_64.rpm
+    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.2.0/libcbmgfx-1.2.0-1.x86_64.rpm
+    $ sudo rpm -Uvh https://github.com/pawelkrol/libcbmgfx/releases/download/libcbmgfx-1.2.0/libcbmgfx-devel-1.2.0-1.x86_64.rpm
 
 Install packaging software (optional, if you want to build
 an RPM package):
@@ -84,8 +84,19 @@ Remove all compiled files:
 
 Run the program:
 
-    $ cbmconvert [--force] [--palette=<colodore|pepto|vice>] <input-file.cbm> <output-file.png>
-    $ cbmconvert [--background=<0..15>] [--force] [--interpolate] [--palette=<colodore|pepto|vice>] <input-file.png> <output-file.cbm>
+    $ cbmconvert                                         \
+        [--force]                                        \
+        [--palette=<colodore|palette_6569r5|pepto|vice>] \
+        <input-file.cbm>                                 \
+        <output-file.png>
+
+    $ cbmconvert                                         \
+        [--background=<0..15>]                           \
+        [--force]                                        \
+        [--interpolate]                                  \
+        [--palette=<colodore|palette_6569r5|pepto|vice>] \
+        <input-file.png>                                 \
+        <output-file.cbm>
 
 An appropriate conversion method is automatically detected
 based on the input and output file extensions.

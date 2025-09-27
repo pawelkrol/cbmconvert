@@ -19,10 +19,11 @@ constexpr int default_background = 0;
 const std::string default_palette = "default";
 
 const std::map<std::string, colour_palette> colour_palettes{
-  { "default", colour_palette_default },
-  { "pepto", colour_palette_pepto },
-  { "colodore", colour_palette_colodore },
-  { "vice", colour_palette_vice },
+  { "default",        colour_palette_default        },
+  { "pepto",          colour_palette_pepto          },
+  { "colodore",       colour_palette_colodore       },
+  { "vice",           colour_palette_vice           },
+  { "palette_6569r5", colour_palette_palette_6569r5 },
 };
 
 const std::map<file_format, std::set<file_format>> valid_conversions{
@@ -62,9 +63,11 @@ const std::map<std::string, file_format> file_formats{
 
 std::optional<program_arguments> parse_args(int argc, const char **argv) {
   po::options_description desc
-    ("\ncbmconvert 1.1.0 - versatile CBM graphics file converter"
-     "\nCopyright (C) 2025-09-23 by Pawel Krol\n"
-     "\nUsage: cbmconvert [--background=<0..15>] [--force] [--interpolate] [--palette=<colodore|pepto|vice>] <input-file> <output-file>"
+    ("\ncbmconvert 1.2.0 - versatile CBM graphics file converter"
+     "\nCopyright (C) 2025-09-27 by Pawel Krol\n"
+     "\nUsage: cbmconvert [--background=<0..15>] [--force] [--interpolate] \\"
+     "\n                  [--palette=<colodore|palette_6569r5|pepto|vice>] \\"
+     "\n                  <input-file> <output-file>"
      "\nArguments");
 
   int background;

@@ -77,7 +77,7 @@ bool match_validation_errors(const std::string& command, const std::string& erro
   return result;
 }
 
-void test_file_coversion(const std::vector<std::string>& command) {
+void test_file_conversion(const std::vector<std::string>& command) {
   int argc = command.size();
   const char **argv = static_cast<const char **>(malloc(sizeof(char *) * argc));
   const char **arg = argv;
@@ -158,7 +158,7 @@ TEST_CASE("aas2fcp") {
   const std::string temp_fcp = "temp.fcp";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_aas), temp_fcp };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_fcp);
 }
@@ -167,7 +167,7 @@ TEST_CASE("aas2kla") {
   const std::string temp_kla = "temp.kla";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_aas), temp_kla };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_kla);
 }
@@ -176,7 +176,7 @@ TEST_CASE("aas2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_aas), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -185,7 +185,7 @@ TEST_CASE("art2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(desolate_art), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -194,7 +194,7 @@ TEST_CASE("fcp2aas") {
   const std::string temp_aas = "temp.aas";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_fcp), temp_aas };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_aas);
 }
@@ -203,7 +203,7 @@ TEST_CASE("fcp2kla") {
   const std::string temp_kla = "temp.kla";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_fcp), temp_kla };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_kla);
 }
@@ -212,7 +212,7 @@ TEST_CASE("fcp2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_fcp), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -221,7 +221,7 @@ TEST_CASE("fli2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(stella_fd2), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -230,7 +230,7 @@ TEST_CASE("fun2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(zlypan_fun), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -239,7 +239,7 @@ TEST_CASE("gfun2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(scissors_gun), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -248,7 +248,7 @@ TEST_CASE("kla2aas") {
   const std::string temp_aas = "temp.aas";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_kla), temp_aas };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_aas);
 }
@@ -257,7 +257,7 @@ TEST_CASE("kla2fcp") {
   const std::string temp_fcp = "temp.fcp";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_kla), temp_fcp };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_fcp);
 }
@@ -266,7 +266,7 @@ TEST_CASE("kla2png") {
   const std::string temp_png = "temp.png";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_kla), temp_png };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_png);
 }
@@ -275,7 +275,7 @@ TEST_CASE("png2aas") {
   const std::string temp_aas = "temp.aas";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_png), temp_aas };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_aas);
 }
@@ -284,7 +284,7 @@ TEST_CASE("png2art") {
   const std::string temp_art = "temp.art";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(desolate_png), temp_art };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_art);
 }
@@ -293,7 +293,7 @@ TEST_CASE("png2fcp") {
   const std::string temp_fcp = "temp.fcp";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_png), temp_fcp };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_fcp);
 }
@@ -302,7 +302,7 @@ TEST_CASE("png2kla") {
   const std::string temp_kla = "temp.kla";
 
   std::vector<std::string> args{ "cbmconvert", "--force", file_path(frighthof83_png), temp_kla };
-  test_file_coversion(args);
+  test_file_conversion(args);
 
   fs::remove(temp_kla);
 }
